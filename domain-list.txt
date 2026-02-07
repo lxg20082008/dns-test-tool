@@ -1,0 +1,157 @@
+*.push.apple.com
+*.pub.3gppnetwork.org
+cable.auth.com
+network-test.debian.org
+detectportal.firefox.com
+resolver1.opendns.com
+global.turn.twilio.com
+global.stun.twilio.com
+app.yinxiang.com
+injections.adguard.org
+*.blzstatic.cn
+*.cmpassport.com
+id6.me
+open.e.189.cn
+opencloud.wostore.cn
+id.mail.wo.cn
+mdn.open.wo.cn
+hmrz.wo.cn
+nishub1.10010.com
+enrichgw.10010.com
+*.wosms.cn
+*.jegotrip.com.cn
+*.icitymobile.mobi
+*.pingan.com.cn
+*.cmbchina.com
+*.10099.com.cn
+*.microdone.cn
+PDC._msDCS.*.*
+DC._msDCS.*.*
+GC._msDCS.*.*
+
+# QQ登录
++.qq.com
++.tencent.com
+
+# Sony PlayStation
++.stun.playstation.net
+
+# Netflix
++.nflxvideo.net
+
+# ================ 特别重要（新增）开始 ================
+# Cloudflare tunnel
++.argotunnel.com
+
+# ImmortalWRT / OpenWrt / 其他常用站点
++.immortalwrt.org
++.openwrt.org
++.updates.cdn-apple.com
++.hassbian.com
++.zhihu.com
++.csdn.net
++.xylink.com
++.is.autonavi.com
++.gitee.com
++.gitee.io
++.oschina.net
++.giteeusercontent.com
++.giteeassets.com
++.ifeng.com
++.ifengimg.com
++.ifengimg.com.cn
++.ifengimg.net
++.ifengimg.com.edgesuite.net
++.ifengimg.com.edgekey.net
++.ifengimg.com.global.fastly.net
++.ifengimg.com.cdn20.com
++.ifengimg.com.cdn.dnsv1.com
+
+# ================ 特别重要（新增）结束 ================
+
+# Huawei Cloud / DBank / 华为云
++.dbankcloud.cn
++.dbank.com
++.dbankcdn.cn
++.hicloud.com
++.hicloudcdn.com
++.huawei.com
++.huawei.cn
++.huaweicloud.com
++.myhuaweicloud.com
++.hwclouds.com
++.vmall.com
+
+# Alibaba Cloud / 阿里云
++.aliyun.com
++.alicloudapi.com
++.aliyuncs.com
++.aliyundrive.com
++.aliyundoc.com
++.aliyun-iot-share.com
++.taobao.com
++.tmall.com
++.alipay.com
++.alipayobjects.com
+
+# Tencent Cloud / 腾讯云
++.qcloud.com
++.tencentcloud.com
++.myqcloud.com
++.qcloudcdn.com
++.weixin.com
++.wechat.com
++.tenpay.com
+
+# Baidu Cloud / 百度云
++.baidu.com
++.baidubce.com
++.bdstatic.com
++.bcebos.com
++.baidupcs.com
+
+# ByteDance / 火山引擎
++.volcengine.com
++.volccdn.com
++.bytecdn.cn
++.douyin.com
++.douyincdn.com
++.toutiao.com
+
+# JD Cloud / 京东云
++.jdcloud.com
++.jd.com
++.jdcdn.com
+
+# NetEase Cloud / 网易云
++.163.com
++.126.net
++.netease.com
++.music.163.com
+
+# Kingsoft Cloud / 金山云
++.ksyun.com
++.ksyuncdn.com
+
+# Qiniu Cloud / 七牛云
++.qiniu.com
++.qiniucdn.com
++.qiniudns.com
+
+# UCloud / 又拍云
++.ucloud.cn
++.ucloud.com.cn
++.upaiyun.com
++.upyun.com
+
+# China Mobile / 电信运营商
++.chinamobile.com
++.10086.cn
+
+# China Telecom
++.chinatelecom.com.cn
++.189.cn
+
+# China Unicom
++.chinaunicom.com
++.10010.com
